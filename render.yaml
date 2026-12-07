@@ -1,0 +1,10 @@
+# Render blueprint: API + frontend as one Docker web service.
+services:
+  - type: web
+    name: customer-intelligence-platform
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://your-frontend.netlify.app   # set to your Netlify/Vercel URL if you host the frontend separately

@@ -1,0 +1,560 @@
+[
+ {
+  "assumptions": {
+   "total_budget": 50000.0,
+   "fixed_campaign_costs": 3000.0,
+   "horizon_months": 6,
+   "average_order_value": 12.78,
+   "contribution_margin": 0.3,
+   "monthly_retention": 0.97,
+   "baseline_monthly_revenue": 1775452.0,
+   "active_customers": 16578,
+   "acq_audience": 200000,
+   "acq_cost_per_reach": 1.0,
+   "acq_conversion_rate": 0.02,
+   "acq_orders_per_month": 5.4,
+   "ret_at_risk_customers": 5900,
+   "ret_cost_per_contact": 4.0,
+   "ret_save_rate": 0.09,
+   "ret_orders_per_month": 5.0,
+   "promo_audience": 16578,
+   "promo_delivery_cost": 0.25,
+   "promo_reward_cost": 4.9,
+   "promo_redemption_rate": 0.385,
+   "promo_incrementality": 0.25,
+   "promo_spend_per_redemption": 52.85
+  },
+  "allocation": {
+   "acquisition": 20000,
+   "retention": 10000,
+   "promotions": 5000
+  },
+  "result": {
+   "allocation": {
+    "acquisition": 20000,
+    "retention": 10000,
+    "promotions": 5000
+   },
+   "media_spend": 35000,
+   "fixed_costs": 3000.0,
+   "total_spend": 38000.0,
+   "unallocated": 12000.0,
+   "baseline_revenue": 10652712.0,
+   "incremental_revenue": 222610.7154433104,
+   "projected_revenue": 10875322.715443311,
+   "gross_profit": 66783.21463299311,
+   "net_profit": 28783.214632993113,
+   "roi": 0.7574530166577135,
+   "break_even_revenue": 126666.66666666667,
+   "break_even_margin_of_safety": 0.4309947460776058,
+   "incremental_conversions": 774.1319372377662,
+   "cost_per_incremental_conversion": 49.08723974829204,
+   "new_customers": 380.6503278561619,
+   "cac": 52.54165972387523,
+   "customers_saved": 183.4066688883425,
+   "retention_lift_pp": 0.011063256658724966,
+   "at_risk_retained_share": 0.031085876082769914,
+   "incremental_orders": 210.07494049326183,
+   "promo_break_even_incrementality": 0.35000634811420056,
+   "value_per_new_customer": 384.2311998613284,
+   "value_per_saved_customer": 355.76962950123,
+   "levers": {
+    "acquisition": {
+     "spend": 20000,
+     "incremental_revenue": 146257.7321997811,
+     "gross_profit": 43877.31965993433,
+     "net_profit": 23877.31965993433,
+     "roi": 1.1938659829967164,
+     "conversions": 380.6503278561619,
+     "conversion_label": "new customers",
+     "cost_per_conversion": 52.54165972387523
+    },
+    "retention": {
+     "spend": 10000,
+     "incremental_revenue": 65250.522638460374,
+     "gross_profit": 19575.156791538113,
+     "net_profit": 9575.156791538113,
+     "roi": 0.9575156791538113,
+     "conversions": 183.4066688883425,
+     "conversion_label": "customers saved",
+     "cost_per_conversion": 54.5236444269536
+    },
+    "promotions": {
+     "spend": 5000,
+     "incremental_revenue": 11102.460605068889,
+     "gross_profit": 3330.738181520667,
+     "net_profit": -1669.2618184793332,
+     "roi": -0.3338523636958666,
+     "conversions": 210.07494049326183,
+     "conversion_label": "incremental redemptions",
+     "cost_per_conversion": 23.801030185989152
+    }
+   }
+  }
+ },
+ {
+  "assumptions": {
+   "total_budget": 50000.0,
+   "fixed_campaign_costs": 3000.0,
+   "horizon_months": 6,
+   "average_order_value": 12.78,
+   "contribution_margin": 0.3,
+   "monthly_retention": 0.97,
+   "baseline_monthly_revenue": 1775452.0,
+   "active_customers": 16578,
+   "acq_audience": 200000,
+   "acq_cost_per_reach": 1.0,
+   "acq_conversion_rate": 0.02,
+   "acq_orders_per_month": 5.4,
+   "ret_at_risk_customers": 5900,
+   "ret_cost_per_contact": 4.0,
+   "ret_save_rate": 0.09,
+   "ret_orders_per_month": 5.0,
+   "promo_audience": 16578,
+   "promo_delivery_cost": 0.25,
+   "promo_reward_cost": 4.9,
+   "promo_redemption_rate": 0.385,
+   "promo_incrementality": 0.25,
+   "promo_spend_per_redemption": 52.85
+  },
+  "allocation": {
+   "acquisition": 0,
+   "retention": 0,
+   "promotions": 0
+  },
+  "result": {
+   "allocation": {
+    "acquisition": 0,
+    "retention": 0,
+    "promotions": 0
+   },
+   "media_spend": 0,
+   "fixed_costs": 3000.0,
+   "total_spend": 3000.0,
+   "unallocated": 47000.0,
+   "baseline_revenue": 10652712.0,
+   "incremental_revenue": 0.0,
+   "projected_revenue": 10652712.0,
+   "gross_profit": 0.0,
+   "net_profit": -3000.0,
+   "roi": -1.0,
+   "break_even_revenue": 10000.0,
+   "break_even_margin_of_safety": null,
+   "incremental_conversions": 0.0,
+   "cost_per_incremental_conversion": null,
+   "new_customers": 0.0,
+   "cac": null,
+   "customers_saved": 0.0,
+   "retention_lift_pp": 0.0,
+   "at_risk_retained_share": 0.0,
+   "incremental_orders": 0.0,
+   "promo_break_even_incrementality": 0.35000634811420056,
+   "value_per_new_customer": 384.2311998613284,
+   "value_per_saved_customer": 355.76962950123,
+   "levers": {
+    "acquisition": {
+     "spend": 0,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": 0.0,
+     "roi": null,
+     "conversions": 0.0,
+     "conversion_label": "new customers",
+     "cost_per_conversion": null
+    },
+    "retention": {
+     "spend": 0,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": 0.0,
+     "roi": null,
+     "conversions": 0.0,
+     "conversion_label": "customers saved",
+     "cost_per_conversion": null
+    },
+    "promotions": {
+     "spend": 0,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": 0.0,
+     "roi": null,
+     "conversions": 0.0,
+     "conversion_label": "incremental redemptions",
+     "cost_per_conversion": null
+    }
+   }
+  }
+ },
+ {
+  "assumptions": {
+   "total_budget": 50000.0,
+   "fixed_campaign_costs": 3000.0,
+   "horizon_months": 1,
+   "average_order_value": 12.78,
+   "contribution_margin": 0.3,
+   "monthly_retention": 0.5,
+   "baseline_monthly_revenue": 1775452.0,
+   "active_customers": 16578,
+   "acq_audience": 200000,
+   "acq_cost_per_reach": 1.0,
+   "acq_conversion_rate": 0.02,
+   "acq_orders_per_month": 5.4,
+   "ret_at_risk_customers": 5900,
+   "ret_cost_per_contact": 4.0,
+   "ret_save_rate": 0.09,
+   "ret_orders_per_month": 5.0,
+   "promo_audience": 16578,
+   "promo_delivery_cost": 0.25,
+   "promo_reward_cost": 4.9,
+   "promo_redemption_rate": 0.385,
+   "promo_incrementality": 0.25,
+   "promo_spend_per_redemption": 52.85
+  },
+  "allocation": {
+   "acquisition": 1000,
+   "retention": 40000,
+   "promotions": 2000
+  },
+  "result": {
+   "allocation": {
+    "acquisition": 1000,
+    "retention": 40000,
+    "promotions": 2000
+   },
+   "media_spend": 43000,
+   "fixed_costs": 3000.0,
+   "total_spend": 46000.0,
+   "unallocated": 4000.0,
+   "baseline_revenue": 1775452.0,
+   "incremental_revenue": 33707.35082660187,
+   "projected_revenue": 1809159.350826602,
+   "gross_profit": 10112.20524798056,
+   "net_profit": -35887.79475201944,
+   "roi": -0.7801694511308574,
+   "break_even_revenue": 153333.33333333334,
+   "break_even_margin_of_safety": -3.548958300582986,
+   "incremental_conversions": 541.0546175272875,
+   "cost_per_incremental_conversion": 85.01914318785023,
+   "new_customers": 19.95008322927072,
+   "cac": 50.12510416662333,
+   "customers_saved": 433.50054707088236,
+   "retention_lift_pp": 0.02614914628247571,
+   "at_risk_retained_share": 0.0734746689950648,
+   "incremental_orders": 87.60398722713445,
+   "promo_break_even_incrementality": 0.35000634811420056,
+   "value_per_new_customer": 69.012,
+   "value_per_saved_customer": 63.9,
+   "levers": {
+    "acquisition": {
+     "spend": 1000,
+     "incremental_revenue": 1376.795143818431,
+     "gross_profit": 413.0385431455293,
+     "net_profit": -586.9614568544707,
+     "roi": -0.5869614568544708,
+     "conversions": 19.95008322927072,
+     "conversion_label": "new customers",
+     "cost_per_conversion": 50.12510416662333
+    },
+    "retention": {
+     "spend": 40000,
+     "incremental_revenue": 27700.684957829384,
+     "gross_profit": 8310.205487348814,
+     "net_profit": -31689.794512651184,
+     "roi": -0.7922448628162796,
+     "conversions": 433.50054707088236,
+     "conversion_label": "customers saved",
+     "cost_per_conversion": 92.27208655277553
+    },
+    "promotions": {
+     "spend": 2000,
+     "incremental_revenue": 4629.870724954056,
+     "gross_profit": 1388.9612174862166,
+     "net_profit": -611.0387825137834,
+     "roi": -0.3055193912568917,
+     "conversions": 87.60398722713445,
+     "conversion_label": "incremental redemptions",
+     "cost_per_conversion": 22.83001109087099
+    }
+   }
+  }
+ },
+ {
+  "assumptions": {
+   "total_budget": 50000.0,
+   "fixed_campaign_costs": 3000.0,
+   "horizon_months": 6,
+   "average_order_value": 12.78,
+   "contribution_margin": 0.6,
+   "monthly_retention": 0.97,
+   "baseline_monthly_revenue": 1775452.0,
+   "active_customers": 16578,
+   "acq_audience": 200000,
+   "acq_cost_per_reach": 1.0,
+   "acq_conversion_rate": 0.02,
+   "acq_orders_per_month": 5.4,
+   "ret_at_risk_customers": 5900,
+   "ret_cost_per_contact": 4.0,
+   "ret_save_rate": 0.09,
+   "ret_orders_per_month": 5.0,
+   "promo_audience": 16578,
+   "promo_delivery_cost": 0.25,
+   "promo_reward_cost": 4.9,
+   "promo_redemption_rate": 0.385,
+   "promo_incrementality": 0.9,
+   "promo_spend_per_redemption": 52.85
+  },
+  "allocation": {
+   "acquisition": 0,
+   "retention": 0,
+   "promotions": 47000
+  },
+  "result": {
+   "allocation": {
+    "acquisition": 0,
+    "retention": 0,
+    "promotions": 47000
+   },
+   "media_spend": 47000,
+   "fixed_costs": 3000.0,
+   "total_spend": 50000.0,
+   "unallocated": 0.0,
+   "baseline_revenue": 10652712.0,
+   "incremental_revenue": 223050.47142590632,
+   "projected_revenue": 10875762.471425906,
+   "gross_profit": 133830.28285554377,
+   "net_profit": 83830.28285554377,
+   "roi": 1.6766056571108754,
+   "break_even_revenue": 83333.33333333334,
+   "break_even_margin_of_safety": 0.6263924805869989,
+   "incremental_conversions": 4220.444114019041,
+   "cost_per_incremental_conversion": 11.847094440586263,
+   "new_customers": 0.0,
+   "cac": null,
+   "customers_saved": 0.0,
+   "retention_lift_pp": 0.0,
+   "at_risk_retained_share": 0.0,
+   "incremental_orders": 4220.444114019041,
+   "promo_break_even_incrementality": 0.17500317405710028,
+   "value_per_new_customer": 384.2311998613284,
+   "value_per_saved_customer": 355.76962950123,
+   "levers": {
+    "acquisition": {
+     "spend": 0,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": 0.0,
+     "roi": null,
+     "conversions": 0.0,
+     "conversion_label": "new customers",
+     "cost_per_conversion": null
+    },
+    "retention": {
+     "spend": 0,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": 0.0,
+     "roi": null,
+     "conversions": 0.0,
+     "conversion_label": "customers saved",
+     "cost_per_conversion": null
+    },
+    "promotions": {
+     "spend": 47000,
+     "incremental_revenue": 223050.47142590632,
+     "gross_profit": 133830.28285554377,
+     "net_profit": 86830.28285554377,
+     "roi": 1.8474528267136974,
+     "conversions": 4220.444114019041,
+     "conversion_label": "incremental redemptions",
+     "cost_per_conversion": 11.136268774151088
+    }
+   }
+  }
+ },
+ {
+  "assumptions": {
+   "total_budget": 50000.0,
+   "fixed_campaign_costs": 3000.0,
+   "horizon_months": 6,
+   "average_order_value": 12.78,
+   "contribution_margin": 0.3,
+   "monthly_retention": 0.97,
+   "baseline_monthly_revenue": 1775452.0,
+   "active_customers": 16578,
+   "acq_audience": 0,
+   "acq_cost_per_reach": 1.0,
+   "acq_conversion_rate": 0.02,
+   "acq_orders_per_month": 5.4,
+   "ret_at_risk_customers": 10,
+   "ret_cost_per_contact": 4.0,
+   "ret_save_rate": 0.09,
+   "ret_orders_per_month": 5.0,
+   "promo_audience": 16578,
+   "promo_delivery_cost": 0.25,
+   "promo_reward_cost": 4.9,
+   "promo_redemption_rate": 0.385,
+   "promo_incrementality": 0.25,
+   "promo_spend_per_redemption": 52.85
+  },
+  "allocation": {
+   "acquisition": 5000,
+   "retention": 5000,
+   "promotions": 5000
+  },
+  "result": {
+   "allocation": {
+    "acquisition": 5000,
+    "retention": 5000,
+    "promotions": 5000
+   },
+   "media_spend": 15000,
+   "fixed_costs": 3000.0,
+   "total_spend": 18000.0,
+   "unallocated": 32000.0,
+   "baseline_revenue": 10652712.0,
+   "incremental_revenue": 11422.653271619996,
+   "projected_revenue": 10664134.65327162,
+   "gross_profit": 3426.7959814859987,
+   "net_profit": -14573.204018514001,
+   "roi": -0.8096224454730001,
+   "break_even_revenue": 60000.0,
+   "break_even_margin_of_safety": -4.252720061902974,
+   "incremental_conversions": 210.97494049326184,
+   "cost_per_incremental_conversion": 85.31818972393495,
+   "new_customers": 0.0,
+   "cac": null,
+   "customers_saved": 0.8999999999999999,
+   "retention_lift_pp": 5.428881650380021e-05,
+   "at_risk_retained_share": 0.09,
+   "incremental_orders": 210.07494049326183,
+   "promo_break_even_incrementality": 0.35000634811420056,
+   "value_per_new_customer": 384.2311998613284,
+   "value_per_saved_customer": 355.76962950123,
+   "levers": {
+    "acquisition": {
+     "spend": 5000,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": -5000.0,
+     "roi": -1.0,
+     "conversions": 0.0,
+     "conversion_label": "new customers",
+     "cost_per_conversion": null
+    },
+    "retention": {
+     "spend": 5000,
+     "incremental_revenue": 320.192666551107,
+     "gross_profit": 96.0577999653321,
+     "net_profit": -4903.942200034668,
+     "roi": -0.9807884400069335,
+     "conversions": 0.8999999999999999,
+     "conversion_label": "customers saved",
+     "cost_per_conversion": 5555.555555555556
+    },
+    "promotions": {
+     "spend": 5000,
+     "incremental_revenue": 11102.460605068889,
+     "gross_profit": 3330.738181520667,
+     "net_profit": -1669.2618184793332,
+     "roi": -0.3338523636958666,
+     "conversions": 210.07494049326183,
+     "conversion_label": "incremental redemptions",
+     "cost_per_conversion": 23.801030185989152
+    }
+   }
+  }
+ },
+ {
+  "assumptions": {
+   "total_budget": 1000,
+   "fixed_campaign_costs": 2000,
+   "horizon_months": 6,
+   "average_order_value": 12.78,
+   "contribution_margin": 0.3,
+   "monthly_retention": 0.97,
+   "baseline_monthly_revenue": 1775452.0,
+   "active_customers": 16578,
+   "acq_audience": 200000,
+   "acq_cost_per_reach": 1.0,
+   "acq_conversion_rate": 0.02,
+   "acq_orders_per_month": 5.4,
+   "ret_at_risk_customers": 5900,
+   "ret_cost_per_contact": 4.0,
+   "ret_save_rate": 0.09,
+   "ret_orders_per_month": 5.0,
+   "promo_audience": 16578,
+   "promo_delivery_cost": 0.25,
+   "promo_reward_cost": 4.9,
+   "promo_redemption_rate": 0.385,
+   "promo_incrementality": 0.25,
+   "promo_spend_per_redemption": 52.85
+  },
+  "allocation": {
+   "acquisition": 0,
+   "retention": 0,
+   "promotions": 0
+  },
+  "result": {
+   "allocation": {
+    "acquisition": 0,
+    "retention": 0,
+    "promotions": 0
+   },
+   "media_spend": 0,
+   "fixed_costs": 2000,
+   "total_spend": 2000,
+   "unallocated": 0.0,
+   "baseline_revenue": 10652712.0,
+   "incremental_revenue": 0.0,
+   "projected_revenue": 10652712.0,
+   "gross_profit": 0.0,
+   "net_profit": -2000.0,
+   "roi": -1.0,
+   "break_even_revenue": 6666.666666666667,
+   "break_even_margin_of_safety": null,
+   "incremental_conversions": 0.0,
+   "cost_per_incremental_conversion": null,
+   "new_customers": 0.0,
+   "cac": null,
+   "customers_saved": 0.0,
+   "retention_lift_pp": 0.0,
+   "at_risk_retained_share": 0.0,
+   "incremental_orders": 0.0,
+   "promo_break_even_incrementality": 0.35000634811420056,
+   "value_per_new_customer": 384.2311998613284,
+   "value_per_saved_customer": 355.76962950123,
+   "levers": {
+    "acquisition": {
+     "spend": 0,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": 0.0,
+     "roi": null,
+     "conversions": 0.0,
+     "conversion_label": "new customers",
+     "cost_per_conversion": null
+    },
+    "retention": {
+     "spend": 0,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": 0.0,
+     "roi": null,
+     "conversions": 0.0,
+     "conversion_label": "customers saved",
+     "cost_per_conversion": null
+    },
+    "promotions": {
+     "spend": 0,
+     "incremental_revenue": 0.0,
+     "gross_profit": 0.0,
+     "net_profit": 0.0,
+     "roi": null,
+     "conversions": 0.0,
+     "conversion_label": "incremental redemptions",
+     "cost_per_conversion": null
+    }
+   }
+  }
+ }
+]

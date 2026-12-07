@@ -1,0 +1,21 @@
+// Plain-language definitions shown in metric tooltips. Formulas match backend/core/metrics.py.
+export const GLOSSARY: Record<string, { label: string; formula: string; plain: string }> = {
+  revenue: { label: 'Observed revenue', formula: 'Sum of transaction amounts', plain: 'Total spend recorded in the selected days for the selected customers. The dataset is simulated.' },
+  aov: { label: 'Average transaction value', formula: 'Revenue ÷ number of transactions', plain: 'How much a customer spends per visit on average. The median is lower ($8.89) because a few large orders pull the mean up.' },
+  members: { label: 'Customers', formula: 'Members matching the filters', plain: 'Rewards members in the selection, including those who did not purchase in the period.' },
+  repeat: { label: 'Repeat purchase rate', formula: 'Customers with 2+ purchases ÷ purchasing customers', plain: 'Share of buyers who came back at least once in the period.' },
+  retention: { label: 'Period retention', formula: 'Active in both halves ÷ active in first half', plain: 'Of customers who bought in the first half of the selected period, the share who bought again in the second half.' },
+  growth: { label: 'Revenue growth', formula: '(Daily revenue, 2nd half − 1st half) ÷ 1st half', plain: 'Compares average daily revenue between the two halves of the selected period. In this dataset growth follows offer send waves.' },
+  promo: { label: 'Promotional conversion', formula: 'Influenced conversions ÷ offers received', plain: 'An offer counts as converted only if the customer viewed it before completing it (or, for informational offers, bought after viewing).' },
+  clv: { label: 'Customer lifetime value (12-mo est.)', formula: 'Σ (monthly spend × margin × retentionᵗ ÷ (1+d)ᵗ), t = 0..11', plain: 'Expected contribution from a customer over 12 months, using an assumed 30% margin, 1% monthly discount rate, and each segment\'s observed short-term retention. An estimate under assumptions.' },
+  reward_share: { label: 'Reward cost share', formula: 'Rewards paid ÷ revenue', plain: 'How much of revenue was given back as offer rewards.' },
+  cac: { label: 'Customer acquisition cost', formula: 'Acquisition spend ÷ new customers', plain: 'Not available in the data: there is no acquisition spend. Modeled under assumptions on the Budget page.' },
+  romi: { label: 'Return on marketing investment', formula: '(Incremental gross profit − spend) ÷ spend', plain: 'Not measurable here: no randomized control group, so incremental revenue is unknown.' },
+  risk: { label: 'Inactivity risk', formula: 'P(no purchase in next 7 days)', plain: 'Model-predicted probability that an active customer makes no purchase next week.' },
+  roi: { label: 'Marketing ROI', formula: '(Incremental revenue × margin − total spend) ÷ total spend', plain: 'Profit returned per dollar spent, after recovering the spend itself.' },
+  break_even: { label: 'Break-even revenue', formula: 'Total spend ÷ contribution margin', plain: 'Incremental revenue the plan must create before it pays for itself.' },
+  safety: { label: 'Margin of safety', formula: '1 − total spend ÷ gross profit', plain: 'How far all response rates could fall, proportionally, before the plan stops paying back.' },
+  cpic: { label: 'Cost per incremental conversion', formula: 'Total spend ÷ (new + saved customers + incremental redemptions)', plain: 'Average cost of one outcome the campaign created.' },
+  break_even_incr: { label: 'Break-even incrementality', formula: 'Reward cost ÷ (margin × spend by converted customers in the offer window)', plain: 'Share of converted customers\' spend that must be truly caused by the offer for it to pay back. Lower is easier to justify.' },
+  unviewed: { label: 'Completed without viewing', formula: 'Completions with no prior view ÷ all completions', plain: 'Rewards paid to customers who never saw the offer, so the offer cannot have influenced the purchase.' },
+}

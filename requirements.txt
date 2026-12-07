@@ -1,0 +1,20 @@
+# Python 3.12. Pinned to the versions the pipeline, API and tests were verified with.
+# Data and analytics
+pandas==2.2.3
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+shap==0.54.1
+joblib==1.6.0
+openpyxl==3.1.5          # reads the Online Retail II workbook
+# API
+fastapi==0.165.2
+uvicorn==0.56.0
+pydantic==2.14.4
+# Executive report
+reportlab==5.1.3
+matplotlib==3.11.2
+# Tests
+pytest==9.2.0
+httpx==0.29.0            # FastAPI TestClient

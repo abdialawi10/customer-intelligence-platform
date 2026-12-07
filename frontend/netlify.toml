@@ -1,0 +1,14 @@
+# Netlify: set the site's base directory to `frontend`.
+# Set VITE_API_URL in the Netlify UI to your Render URL. If the API is asleep or
+# unset, the app falls back to the bundled snapshot (demo mode).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

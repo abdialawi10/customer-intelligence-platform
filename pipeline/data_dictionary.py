@@ -1,0 +1,103 @@
+"""Column descriptions for every table written to the SQLite database."""
+
+TABLES = {
+    "offers": {
+        "description": "Offer templates from portfolio.json (Starbucks simulated data).",
+        "columns": {
+            "offer_id": "Original 32-character offer identifier",
+            "offer_code": "Short code assigned in this project: B=BOGO, D=discount, I=informational",
+            "offer_label": "Readable description: type, reward, spend threshold, validity",
+            "offer_type": "bogo, discount or informational",
+            "reward": "Reward value in dollars granted on completion",
+            "difficulty": "Minimum spend in dollars required to complete the offer",
+            "duration_days": "Validity period in days",
+            "duration_hours": "Validity period in hours (duration_days x 24)",
+            "ch_email": "1 if delivered by email", "ch_mobile": "1 if delivered in the mobile app",
+            "ch_social": "1 if delivered through social media", "ch_web": "1 if delivered on the web",
+            "n_channels": "Number of delivery channels",
+        },
+    },
+    "customers": {
+        "description": "Rewards members from profile.json, cleaned.",
+        "columns": {
+            "customer_key": "Integer surrogate key assigned in this project (ordered by join date)",
+            "customer_id": "Original anonymized 32-character member id",
+            "display_id": "First 8 characters of customer_id, used in the UI",
+            "gender": "Male, Female, Other or Unknown (missing)",
+            "age": "Age in years; null where the source used the 118 sentinel",
+            "age_band": "Age group", "income": "Annual income in dollars (null where missing)",
+            "income_band": "Income group", "member_since": "Date the customer joined the rewards program",
+            "tenure_days": "Days between joining and the assumed study start (2018-07-27)",
+            "cohort_year": "Year the customer joined",
+            "demographics_missing": "1 if age, gender and income are all missing (2,175 profiles)",
+        },
+    },
+    "transactions": {
+        "description": "Purchase events from transcript.json.",
+        "columns": {
+            "transaction_id": "Integer surrogate key", "customer_id": "Member id",
+            "hour": "Hours since the start of the test (0-714)", "day": "Day index (hour // 24, 0-29)",
+            "amount": "Purchase amount in dollars",
+            "is_large": "1 if amount > $100 (flagged outlier, kept in totals)",
+        },
+    },
+    "offer_events": {
+        "description": "Offer received/viewed/completed events from transcript.json.",
+        "columns": {
+            "customer_id": "Member id", "event": "received, viewed or completed", "offer_id": "Offer id",
+            "hour": "Hours since test start", "day": "Day index", "reward": "Reward paid (completed events only)",
+        },
+    },
+    "offer_instances": {
+        "description": "One row per offer receipt, with the view and completion attributed to that receipt "
+                       "(built in this project; see pipeline/starbucks.py:attribute_offers).",
+        "columns": {
+            "instance_id": "Integer surrogate key", "customer_id": "Member id", "offer_id": "Offer id",
+            "offer_code": "Short offer code", "offer_type": "Offer type",
+            "received_hour": "Hour the offer was received", "expiry_hour": "received_hour + validity",
+            "viewed_hour": "Hour of the attributed view (null if not viewed in the window)",
+            "completed_hour": "Hour of the attributed completion (null if not completed)",
+            "viewed": "1 if viewed within validity", "completed": "1 if completed within validity",
+            "viewed_before_completion": "1 if the view happened before the completion (influenced completion)",
+            "converted": "Influenced completion (BOGO/discount) or purchase after viewing (informational)",
+            "outcome": "Readable outcome category", "reward": "Offer reward value",
+            "difficulty": "Offer spend threshold", "reward_cost": "Reward paid for this instance (0 if not completed)",
+            "window_spend": "Customer spend during the validity window",
+            "window_transactions": "Purchases during the validity window",
+            "post_view_transactions": "Purchases after the view and before expiry",
+            "segment": "Customer segment", "gender": "Customer gender", "age_band": "Customer age band",
+            "income_band": "Customer income band", "demographics_missing": "1 if demographics are missing",
+            "ch_social": "1 if the offer used social", "ch_web": "1 if the offer used web",
+        },
+    },
+    "customer_features": {
+        "description": "One row per member: RFM, offer response, segment, CLV estimate and inactivity risk.",
+        "columns": {
+            "customer_id": "Member id", "frequency": "Purchases in the 30-day window",
+            "monetary": "Spend in the 30-day window", "median_ticket": "Median purchase value",
+            "avg_ticket": "Mean purchase value", "last_hour": "Hour of the last purchase",
+            "active_days": "Distinct days with a purchase",
+            "recency_days": "Days from last purchase to end of window (30 if never purchased)",
+            "offers_received": "Offers received", "offers_viewed": "Offers viewed",
+            "offers_completed": "BOGO/discount offers completed",
+            "influenced_completions": "Completions that followed a view",
+            "unviewed_completions": "Completions without a prior view", "reward_cost": "Rewards paid to the customer",
+            "influence_rate": "Influenced completions / BOGO+discount offers received",
+            "view_rate": "Offers viewed / offers received",
+            "active_first_half": "1 if purchased in days 1-15", "active_both_halves": "1 if purchased in days 1-15 and 16-30",
+            "tenure_days": "Days in program at study start", "cluster": "K-Means cluster number (null for non-purchasers)",
+            "segment": "Named segment", "clv_estimate": "Estimated customer lifetime value (assumption-based)",
+            "risk_score": "Predicted probability of no purchase in the next 7 days (null if already lapsed)",
+            "risk_tier": "Low / Medium / High / Lapsed",
+            "risk_reasons": "JSON list of the top features pushing this customer's risk up (SHAP)",
+        },
+    },
+    "retail_weekly": {
+        "description": "UCI Online Retail II weekly gross merchandise revenue (separate case study, GBP).",
+        "columns": {"week": "Week start date (Monday)", "revenue": "Gross merchandise revenue in GBP"},
+    },
+    "artifacts": {
+        "description": "JSON outputs of the pipeline (model metrics, segment profiles, forecasts, etc.).",
+        "columns": {"name": "Artifact name", "json": "Serialized JSON payload"},
+    },
+}
