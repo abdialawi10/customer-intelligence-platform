@@ -153,7 +153,7 @@ The two datasets describe different businesses and are never joined. Raw and pro
 ├── reports/             build_report.py and the generated executive_report.pdf
 ├── tests/               pytest suite and the Python/TypeScript parity fixture
 ├── scripts/             snapshot builder, parity fixture, data dictionary export
-├── docs/                methodology, data dictionary, decisions, feasibility, case study, career kit
+├── docs/                methodology, data dictionary, decisions, feasibility, case study
 ├── notebooks/           pointer to where each analysis lives
 ├── data/raw|processed/  created by the pipeline (git-ignored)
 ├── models/              trained model (git-ignored, rebuilt by the pipeline)
@@ -178,7 +178,6 @@ The two datasets describe different businesses and are never joined. Raw and pro
 - [Decision log](docs/DECISIONS.md): key technical choices and alternatives
 - [Development checklist](docs/DEVELOPMENT_CHECKLIST.md): build phases and QA results
 - [Portfolio case study](docs/CASE_STUDY.md)
-- [Career kit](docs/CAREER_KIT.md): resume bullets, LinkedIn post, interview Q&A
 
 ## License
 
